@@ -1,0 +1,261 @@
+.admin-wrapper {
+	min-height: 100vh;
+	font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	background: #eef1f7;
+	color: #1f2933;
+}
+
+.admin-header {
+	border-bottom: 1px solid #d2d6dc;
+	background: #ffffff;
+}
+
+.admin-header__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 18px 32px;
+}
+
+.admin-header__logout {
+	background: #1f2933;
+	color: #ffffff;
+	border-radius: 6px;
+	padding: 8px 16px;
+	border: none;
+	cursor: pointer;
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+
+.admin-nav {
+	background: #1f2933;
+	color: #ffffff;
+}
+
+.admin-nav__inner {
+	display: flex;
+	gap: 24px;
+	padding: 14px 32px;
+	font-size: 0.95rem;
+}
+
+.admin-nav__link {
+	color: inherit;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.admin-nav__link:hover {
+	text-decoration: underline;
+}
+
+.admin-main {
+	padding: 36px 32px 48px;
+	display: block;
+}
+
+.admin-main > * + * {
+	margin-top: 24px;
+}
+
+.locutor-wrapper {
+	min-height: 100vh;
+	font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	background: #f3f6fb;
+	color: #111827;
+}
+
+.locutor-header {
+	border-bottom: 1px solid #e5e7eb;
+	background: #ffffff;
+}
+
+.locutor-header__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 18px 32px;
+}
+
+.locutor-header__logout {
+	background: #111827;
+	color: #ffffff;
+	border-radius: 6px;
+	padding: 8px 16px;
+	border: none;
+	cursor: pointer;
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+
+.locutor-nav {
+	background: #111827;
+	color: #ffffff;
+}
+
+.locutor-nav__inner {
+	display: flex;
+	gap: 24px;
+	padding: 14px 32px;
+	font-size: 0.95rem;
+}
+
+.locutor-nav__link {
+	color: inherit;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.locutor-nav__link:hover {
+	text-decoration: underline;
+}
+
+.locutor-nav__link--active {
+	text-decoration: underline;
+	font-weight: 600;
+}
+
+.locutor-main {
+	padding: 36px 32px 48px;
+	display: block;
+}
+
+.locutor-main > * + * {
+	margin-top: 24px;
+}
+
+.public-wrapper {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	background: linear-gradient(180deg, #030712 0%, #111827 45%, #0f172a 100%);
+	color: #f8fafc;
+	font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.public-header {
+	background: rgba(15, 23, 42, 0.85);
+	backdrop-filter: blur(8px);
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	border-bottom: 1px solid rgba(226, 232, 240, 0.1);
+}
+
+.public-header__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 18px 48px;
+}
+
+.public-brand {
+	display: flex;
+	flex-direction: column;
+}
+
+.public-brand__title {
+	font-size: 1.25rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+}
+
+.public-brand__tagline {
+	font-size: 0.85rem;
+	color: rgba(226, 232, 240, 0.7);
+}
+
+.public-header__nav {
+	display: flex;
+	gap: 24px;
+	font-size: 0.95rem;
+}
+
+.public-header__link {
+	color: rgba(248, 250, 252, 0.85);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.public-header__link:hover {
+	color: #ffffff;
+}
+
+.public-header__login {
+	background: #f97316;
+	color: #0f172a;
+	padding: 10px 18px;
+	border-radius: 999px;
+	font-weight: 600;
+	text-decoration: none;
+	box-shadow: 0 12px 24px rgba(249, 115, 22, 0.35);
+}
+
+.public-header__login:hover {
+	background: #fb923c;
+}
+
+.public-main {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 48px;
+	padding: 48px;
+}
+
+.public-footer {
+	background: rgba(15, 23, 42, 0.95);
+	border-top: 1px solid rgba(226, 232, 240, 0.12);
+	padding: 24px 48px;
+}
+
+.public-footer__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	font-size: 0.9rem;
+	color: rgba(226, 232, 240, 0.7);
+}
+
+.public-footer__links {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+}
+
+.public-footer__links a {
+	color: rgba(226, 232, 240, 0.9);
+	text-decoration: none;
+}
+
+.public-footer__links a:hover {
+	text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+	.admin-header__inner,
+	.locutor-header__inner,
+	.public-header__inner {
+		padding: 16px 20px;
+	}
+
+	.admin-nav__inner,
+	.locutor-nav__inner,
+	.public-header__nav,
+	.public-main,
+	.public-footer {
+		padding: 16px 20px;
+	}
+
+	.public-header__nav {
+		display: none;
+	}
+
+	.public-main {
+		gap: 32px;
+	}
+}
+

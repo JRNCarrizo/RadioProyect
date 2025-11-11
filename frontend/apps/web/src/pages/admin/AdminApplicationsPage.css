@@ -1,0 +1,236 @@
+.admin-applications {
+	display: grid;
+	gap: 24px;
+}
+
+.admin-applications__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #0f172a;
+	color: #f8fafc;
+	padding: 24px;
+	border-radius: 18px;
+	box-shadow: 0 18px 36px rgba(15, 23, 42, 0.28);
+}
+
+.admin-applications__header h1 {
+	margin: 0 0 6px;
+	font-size: 1.8rem;
+}
+
+.admin-applications__header p {
+	margin: 0;
+	color: rgba(226, 232, 240, 0.75);
+}
+
+.admin-applications__filters {
+	display: flex;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.admin-applications__filters button {
+	padding: 8px 16px;
+	border-radius: 999px;
+	border: 1px solid rgba(15, 23, 42, 0.12);
+	background: #ffffff;
+	cursor: pointer;
+	font-weight: 600;
+	transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.admin-applications__filters button.active {
+	background: #2563eb;
+	color: #ffffff;
+	box-shadow: 0 10px 22px rgba(37, 99, 235, 0.25);
+	border-color: transparent;
+}
+
+.admin-applications__table {
+	background: #ffffff;
+	border-radius: 18px;
+	box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+	padding: 24px;
+	display: grid;
+	gap: 18px;
+}
+
+.admin-applications__list {
+	display: grid;
+	gap: 20px;
+}
+
+.admin-applications__item {
+	border: 1px solid rgba(15, 23, 42, 0.08);
+	border-radius: 16px;
+	padding: 20px;
+	display: grid;
+	gap: 16px;
+}
+
+.admin-applications__item header {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	align-items: flex-start;
+}
+
+.admin-applications__item h2 {
+	margin: 0;
+	font-size: 1.25rem;
+}
+
+.admin-applications__item header p {
+	margin: 6px 0 0;
+	color: #4b5563;
+	font-size: 0.95rem;
+}
+
+.admin-applications__body {
+	display: grid;
+	gap: 12px;
+}
+
+.admin-applications__body span {
+	display: block;
+	font-weight: 600;
+	font-size: 0.85rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #475569;
+	margin-bottom: 4px;
+}
+
+.admin-applications__body p {
+	margin: 0;
+	color: #1f2937;
+	line-height: 1.5;
+}
+
+.admin-applications__meta {
+	display: flex;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.admin-applications__meta a {
+	text-decoration: none;
+	font-weight: 600;
+	color: #2563eb;
+}
+
+.admin-applications__footer {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.admin-applications__notes {
+	display: grid;
+	gap: 4px;
+	font-size: 0.9rem;
+	color: #475569;
+}
+
+.admin-applications__notes p {
+	margin: 0;
+	font-style: italic;
+}
+
+.admin-applications__tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 0.75rem;
+	font-weight: 600;
+}
+
+.admin-applications__tag.success {
+	background: rgba(34, 197, 94, 0.18);
+	color: #166534;
+}
+
+.admin-applications__actions {
+	display: flex;
+	gap: 12px;
+}
+
+.admin-applications__actions button {
+	padding: 8px 16px;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+	font-weight: 600;
+	background: rgba(15, 23, 42, 0.08);
+	color: #0f172a;
+}
+
+.admin-applications__actions button.primary {
+	background: #22c55e;
+	color: #0f172a;
+}
+
+.admin-applications__loading,
+.admin-applications__error,
+.admin-applications__empty {
+	padding: 24px;
+	border-radius: 16px;
+	text-align: center;
+	font-weight: 600;
+}
+
+.admin-applications__loading {
+	color: #2563eb;
+	background: rgba(37, 99, 235, 0.08);
+}
+
+.admin-applications__error {
+	color: #b91c1c;
+	background: rgba(185, 28, 28, 0.08);
+}
+
+.admin-applications__empty {
+	color: #475569;
+	background: rgba(15, 23, 42, 0.05);
+}
+
+.status {
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 0.8rem;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+
+.status-pending {
+	background: rgba(245, 158, 11, 0.15);
+	color: #92400e;
+}
+
+.status-approved {
+	background: rgba(34, 197, 94, 0.18);
+	color: #166534;
+}
+
+.status-rejected {
+	background: rgba(239, 68, 68, 0.18);
+	color: #991b1b;
+}
+
+@media (max-width: 900px) {
+	.admin-applications__item header {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.admin-applications__footer {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+

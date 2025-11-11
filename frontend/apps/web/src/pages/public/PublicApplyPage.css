@@ -1,0 +1,146 @@
+.apply-page {
+	display: grid;
+	gap: 32px;
+	padding: 32px 0 64px;
+}
+
+.apply-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 320px;
+	gap: 24px;
+	align-items: stretch;
+}
+
+.apply-hero__content {
+	background: #0f172a;
+	color: #f8fafc;
+	padding: 36px;
+	border-radius: 20px;
+	box-shadow: 0 24px 48px rgba(15, 23, 42, 0.45);
+	display: grid;
+	gap: 16px;
+}
+
+.apply-hero__content h1 {
+	margin: 0;
+	font-size: 2.2rem;
+}
+
+.apply-hero__content p {
+	margin: 0;
+	font-size: 1.05rem;
+	line-height: 1.6;
+	color: rgba(226, 232, 240, 0.92);
+}
+
+.apply-hero__highlight {
+	background: rgba(15, 23, 42, 0.08);
+	border: 1px solid rgba(15, 23, 42, 0.12);
+	padding: 28px;
+	border-radius: 20px;
+	display: grid;
+	gap: 12px;
+}
+
+.apply-hero__highlight h2 {
+	margin: 0;
+	font-size: 1.3rem;
+	color: #0f172a;
+}
+
+.apply-hero__highlight ul {
+	padding-left: 18px;
+	margin: 0;
+	display: grid;
+	gap: 8px;
+	color: #1f2937;
+}
+
+.apply-form-section {
+	background: #ffffff;
+	border-radius: 24px;
+	padding: 36px;
+	box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+.apply-form {
+	display: grid;
+	gap: 20px;
+}
+
+.apply-form__grid {
+	display: grid;
+	gap: 18px;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.apply-form label {
+	display: grid;
+	gap: 8px;
+	font-size: 0.95rem;
+	color: #1f2937;
+}
+
+.apply-form input,
+.apply-form textarea {
+	border-radius: 12px;
+	border: 1px solid rgba(15, 23, 42, 0.12);
+	padding: 10px 14px;
+	font-size: 0.95rem;
+	background: rgba(15, 23, 42, 0.03);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.apply-form input:focus,
+.apply-form textarea:focus {
+	border-color: #2563eb;
+	box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+	outline: none;
+	background: #ffffff;
+}
+
+.apply-form__footer {
+	display: grid;
+	gap: 10px;
+}
+
+.apply-form__footer button {
+	justify-self: flex-start;
+	padding: 12px 24px;
+	border-radius: 999px;
+	border: none;
+	background: #2563eb;
+	color: #ffffff;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.apply-form__footer button:disabled {
+	opacity: 0.65;
+	cursor: wait;
+	box-shadow: none;
+	transform: none;
+}
+
+.apply-form__footer button:not(:disabled):hover {
+	transform: translateY(-1px);
+	box-shadow: 0 16px 32px rgba(37, 99, 235, 0.25);
+}
+
+.apply-form__error {
+	color: #b91c1c;
+	font-size: 0.9rem;
+}
+
+.apply-form__success {
+	color: #047857;
+	font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+	.apply-hero {
+		grid-template-columns: 1fr;
+	}
+}
+
